@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seyit</title>
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <img id="face" alt="" width="44" height="44" />
+        <div>
+          <h1>Seyit</h1>
+          <p id="greeting"></p>
+        </div>
+        <button id="find" class="gear" type="button" aria-label="Ara" title="Ara"></button><button id="gear" class="gear" type="button" aria-label="Tercihler" title="Tercihler"></button>
+      </div>
+      <nav id="tabs" role="tablist" aria-label="Bölümler"></nav>
+    </header>
+    <div class="ornament" aria-hidden="true"></div>
+    <section id="ogut" class="ogut" aria-label="Öğüt" aria-live="polite"></section>
+    <main id="view"></main>
+    <script type="module" src="/src/panel/main.ts"></script>
+  </body>
+</html>

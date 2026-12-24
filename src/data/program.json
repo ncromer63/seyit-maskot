@@ -1,0 +1,54 @@
+[
+ {
+  "title": "Uyanma",
+  "time": "07:00",
+  "repeat": {
+   "kind": "daily"
+  },
+  "category": "Günlük Yaşam"
+ },
+ {
+  "title": "Kahvaltı",
+  "time": "07:30",
+  "endTime": "08:00",
+  "repeat": {
+   "kind": "daily"
+  },
+  "category": "Günlük Yaşam"
+ },
+ {
+  "title": "Öğle yemeği ve dinlenme",
+  "time": "12:30",
+  "endTime": "13:15",
+  "repeat": {
+   "kind": "daily"
+  },
+  "category": "Günlük Yaşam"
+ },
+ {
+  "title": "Yürüyüş",
+  "time": "18:00",
+  "endTime": "18:30",
+  "repeat": {
+   "kind": "daily"
+  },
+  "category": "Sağlık ve Spor"
+ },
+ {
+  "title": "Kitap okuma",
+  "time": "21:30",
+  "endTime": "22:00",
+  "repeat": {
+   "kind": "daily"
+  },
+  "category": "Maneviyat ve Kitap"
+ },
+ {
+  "title": "Yarının planı",
+  "repeat": {
+   "kind": "daily"
+  },
+  "category": "Planlama ve Değerlendirme",
+  "note": "Esnek · 10 dk"
+ }
+]

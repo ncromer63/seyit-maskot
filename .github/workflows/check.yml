@@ -1,0 +1,39 @@
+# Seyit kalite kapisi (en kucuk tek is akisi). Asil kapi yereldeki komutlardir: npm test, npm run build.
+# Dakika tasarrufu: push tetikleyicisi YOK; yalniz pull_request ve elle calistirma.
+# Ayni PR'a yeni commit gelince eski kosu iptal edilir. Belge ve gorsel degisikliginde kosmaz.
+name: check
+
+on:
+  pull_request:
+    paths:
+      - "src/**"
+      - "src-tauri/**"
+      - "package.json"
+      - "package-lock.json"
+      - "tsconfig.json"
+      - "vite.config.ts"
+      - ".github/workflows/check.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run build

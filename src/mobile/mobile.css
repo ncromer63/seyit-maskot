@@ -1,0 +1,20 @@
+/* Telefon: bütün sayfa kayar, sekmeler altta sabittir; dokunma alanları en az 44 px. */
+:root:has(body.mobile) { --tap: 44px; font-size: 16px; }
+body.mobile { height: auto; min-height: 100dvh; padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+.mobile .top { padding-top: calc(var(--s3) + env(safe-area-inset-top)); }
+.mobile main { overflow: visible; padding-top: var(--s3); }
+.mobile #tabs { position: fixed; inset: auto 0 0; z-index: 20; padding: 17px 0 calc(4px + env(safe-area-inset-bottom)); background: var(--head); color: var(--head-ink); border-top: 2px solid var(--gold); }
+/* Üst başlığın zencereği alt çubukta karşılık bulur */
+.mobile #tabs::after { content: ''; position: absolute; inset: 2px 0 auto; height: 12px; background: var(--gold); mask: var(--zencerek) center / 32px 12px repeat-x; }
+.mobile #tabs::before { inset: 16px auto env(safe-area-inset-bottom) 0; }
+.mobile #tabs button { flex-direction: column; gap: 2px; min-height: 56px; padding: 9px 2px 5px; border-radius: 10px; font: 600 12px var(--sans); }
+.mobile #tabs button:active svg { transform: scale(0.88); }
+.mobile #tabs svg { transition: transform 140ms ease-out; }
+.mobile #tabs svg { width: 23px; height: 23px; }
+.mobile .btn, .mobile .btn.small, .mobile .chip { min-height: 44px; }
+.mobile .chip { border-radius: 22px; }
+.mobile input, .mobile select, .mobile textarea { font-size: 16px; }
+.mobile .week-grid tr > :first-child { width: 52px; }
+.mobile #connection { margin: var(--s2) var(--gutter); font-size: 14px; color: var(--maroon); }
+.mobile .undo-bar { bottom: calc(94px + env(safe-area-inset-bottom)); }
+.mobile .desktop-only { display: none; }

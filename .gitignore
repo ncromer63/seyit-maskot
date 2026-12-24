@@ -1,0 +1,16 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+logs/
+*.log
+.env
+.env.*
+!.env.local.example
+.env.local
+dist-mobile/
+test-results/
+src-tauri/target-b/
+# Kişisel: depoya girmez
+src/data/program.local.json
+docs/ozel/
